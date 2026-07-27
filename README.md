@@ -2,7 +2,7 @@
 
 An end-to-end Machine Learning and Business Intelligence solution designed to forecast AC power generation, monitor inverter health, and track real-time meteorological impacts on solar grids.
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 ## 📌 Project Overview
 Solar energy output fluctuates significantly due to weather variations and hardware performance. This project integrates operational inverter logs with meteorological sensor data to:
