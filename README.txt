@@ -1,43 +1,41 @@
-========================================================================
-SYNTECH 2026 - SOLAR POWER OUTPUT PREDICTION WORKFLOW
-Submission File: README.txt
-========================================================================
+## ☀️ Solar Power Generation & Predictive Analytics Dashboard
 
-1. OVERVIEW
-------------------------------------------------------------------------
-This project contains an automated machine learning workflow built in 
-Altair AI Studio (formerly RapidMiner Studio) to predict solar AC Power 
-output using merged operational plant logs and meteorological sensor data.
+An end-to-end Machine Learning and Business Intelligence solution designed to forecast AC power generation, monitor inverter health, and track real-time meteorological impacts on solar grids.
 
-2. SOFTWARE & ENVIRONMENT REQUIREMENTS
-------------------------------------------------------------------------
-- Software: Altair AI Studio (Educational / General Version 2026.1.1)
-- Platform: Windows 10 / 11
-- Core Operators Used: Join, Filter Examples, Replace Missing Values, 
-  Normalize, Set Role, Split Data, Random Forest, Apply Model, Performance, 
-  Write CSV
+![Dashboard Preview](https://drive.google.com/file/d/1jhf7q56J3ABv1iE2dU4UxBtdJVP9HiPG/view?usp=sharing)
 
-3. INSTRUCTIONS TO EXECUTE THE WORKFLOW (.rmp)
-------------------------------------------------------------------------
-Step 1: Launch Altair AI Studio.
-Step 2: Ensure the input CSV files ('generation_data.csv' and 
-        'weather_sensor_data.csv') are stored in your working folder.
-Step 3: In Altair AI Studio, go to File -> Import Process... and select 
-        'Solar_Power_Prediction.rmp'.
-Step 4: If prompted, update the path in the 'Read CSV' operators to point 
-        to the input datasets on your local drive.
-Step 5: Press F6 or click the Blue Play Button (top toolbar) to execute.
-Step 6: Output predictions will automatically be exported as 
-        'Predictions_Output.csv' in your project directory, and performance 
-        charts will load in the Results perspective.
+---
 
-4. SUBMISSION PACKAGE CONTENTS
-------------------------------------------------------------------------
-- Solar_Power_Prediction.rmp  : Complete Altair AI Studio executable process.
-- Project_Report.pdf          : Technical report detailing data prep, pipeline, 
-                                and results.
-- Presentation.pptx           : Summary deck outlining the project approach.
-- Predictions_Output.csv      : Model predictions generated on test data.
-- README.txt                  : Process execution instructions.
+##📌 Project Overview
+Solar energy output fluctuates significantly due to weather variations and hardware performance. This project integrates operational inverter logs with meteorological sensor data to:
+1. Predict AC power output using dynamic feature engineering and Machine Learning.
+2. Provide interactive operational analytics for plant engineers via a custom Power BI dashboard.
+
+---
+
+##🛠️ Tech Stack & Tools
+ **Data Processing & ML:** Altair AI Studio / Python (Pandas, Scikit-Learn)
+ **Model:** Random Forest Regressor
+ **Business Intelligence:** Power BI Desktop
+ **Data Modeling:** DAX, Time-Series Granularity Optimization, Custom Star Schema
+
+---
+
+##📊 Key Dashboard Features
+ **Time-Series ML Tracking:** Real-time visual comparison between actual AC power generated (`AC_POWER`) and predicted power output (`prediction(AC_POWER)`).
+**Hardware Breakdown:** Inverter-level performance visualization (`SOURCE_KEY`) identifying yield anomalies and underperforming units.
+ **KPI Ribbon:** Top-level executive metrics for Average Solar Irradiance, Total AC Energy Output, and Average Ambient Temperature.
+ **Interactive Slicers:** Date-range selection and Inverter ID toggles for granular diagnostic analysis.
+
+---
+
+## 🔬 Machine Learning Pipeline
+1. **Data Ingestion & Cleaning:** Handled missing values, timestamps, and normalized sensor attributes.
+2. **Feature Engineering:** Calculated solar yield trends and mapped ambient/module temperatures.
+3. **Model Training:** Trained a **Random Forest Regressor** to model non-linear solar radiation behavior.
+4. **Validation:** Evaluated performance using RMSE and MAE, achieving tight convergence with actual generation curves.
+
+---
+
 
 ========================================================================
